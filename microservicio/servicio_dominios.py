@@ -5,7 +5,7 @@ from functools import lru_cache
 app = Flask(__name__)
 
 #Configuración
-API_KEY = "TU_API_KEY_DE_VIRUSTOTAL"  # Reemplazar con tu API key
+API_KEY = "f30c13a01f4ad7679a0efb205b5f385fa7744cb1d0e3c8391682161a2c9536d3" 
 VT_URL = "https://www.virustotal.com/api/v3/domains/"
 
 @lru_cache(maxsize=30)
